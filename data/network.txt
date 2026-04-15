@@ -1,0 +1,15 @@
+NODES
+DowntownAbby Clearbrook Surrey BurgerKing TimHortons DairyQueen
+
+EDGES
+BurgerKing DowntownAbby 5
+BurgerKing Clearbrook 3
+TimHortons Surrey 4
+Clearbrook Surrey 2
+DairyQueen DowntownAbby 6
+DowntownAbby TimHortons 2
+
+PACKAGES
+PKG001 8 DowntownAbby 2.5
+PKG002 5 Surrey 3.0
+PKG003 10 Clearbrook 1.2
